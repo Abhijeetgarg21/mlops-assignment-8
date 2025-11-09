@@ -1,0 +1,5 @@
+outs:
+- md5: 3dbc100eb1ee2a3918e789b72809bccc
+  size: 63777
+  hash: md5
+  path: stock_data_v0.parquet

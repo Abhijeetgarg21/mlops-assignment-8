@@ -1,0 +1,5 @@
+[core]
+    remote = myremote
+['remote "myremote"']
+    url = gs://iitmbs-mlops-21f1003267-opp1
+    credentialpath = ../utility-chimera-473705-p0-b757f4feda82.json
